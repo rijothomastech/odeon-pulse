@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# Data
+data/raw/
+data/private/
+*.db
+*.sqlite
+
+# ML
+models/
+*.pkl
+*.joblib
+*.pt
+*.onnx
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
